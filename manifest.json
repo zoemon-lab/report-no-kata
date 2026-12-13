@@ -1,0 +1,27 @@
+{
+  "name": "レポートノカタ｜レポートの型と書き方チェック",
+  "short_name": "レポートノカタ",
+  "description": "型：実験レポート（目的・仮説・準備・方法・結果・考察・結論）／調べ学習（動機・問い・調べ方・わかったこと・考え・参考文献）／見学レポート（見学先・目的・見たこと聞いたこと・気づき・感想）／意見文（主張・理由①②・反論への答え・まとめ）／自由",
+  "id": "/report-no-kata/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1d4ed8",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
